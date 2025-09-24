@@ -1,33 +1,31 @@
 .truncate-single {
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  cursor: pointer;
-  position: relative;
-  height: 24px; /* Single line height - will be set precisely by JS */
-  transition: height 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
-  line-height: 24px; /* Set explicit line height for consistency */
-}
-
-.truncate-single:hover {
-  white-space: normal;
-  /* Height will be set by JS */
+  line-height: 24px;
 }
 
 .truncate-multi {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  cursor: pointer;
-  position: relative;
-  line-height: 24px; /* Set explicit line height for consistency */
-  transition: height 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
-
-  /* Let JS handle these properties */
-  /* display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 6; */
+  line-height: 24px;
 }
 
-/* Let the JS handle all hover states */
+/* READ MORE/LESS link styles */
+.read-more-link {
+  margin-top: 8px;
+  cursor: pointer;
+}
 
-/* Remove the fade effect classes that were here before */
+.read-more-text {
+  color: #6366f1;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.read-more-text:hover {
+  color: #4f46e5;
+  text-decoration: underline;
+}
+
+/* Smooth transitions for content expansion */
+.truncated-content {
+  transition: height 0.3s ease;
+}

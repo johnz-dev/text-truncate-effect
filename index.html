@@ -28,54 +28,38 @@
             border: 1px solid #eee;
             border-radius: 4px;
         }
-
-        /* Visual indicator for expandable text */
-        .truncate-single::after,
-        .truncate-multi::after {
-            content: "↓";
-            display: inline-block;
-            margin-left: 5px;
-            font-size: 12px;
-            opacity: 0.5;
-        }
-
-        /* Hide indicator on hover */
-        .truncate-single:hover::after,
-        .truncate-multi:hover::after {
-            opacity: 0;
-        }
     </style>
 </head>
 
 <body>
     <div class="container">
-        <h1>Smooth Text Truncation Demo</h1>
+        <h1>Text Truncation with READ MORE Demo</h1>
 
         <h2>Single Line Truncation</h2>
         <div class="truncate-single">
-            This is a single line of text that will be truncated with an ellipsis if it exceeds the available width.
-            Click to expand and see the full text. When expanded, you'll see the entire content without any truncation.
+            This is a single line of text that will be truncated with an ellipsis if it exceeds the available width for
+            demonstration purposes.
         </div>
 
-        <h2>Multi-line Truncation (6 lines)</h2>
+        <h2>Multi-line Truncation (7 lines max)</h2>
         <div class="truncate-multi">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor
-            dui sagittis. In condimentum facilisis porta. Sed nec diam eu diam mattis viverra. Nulla fringilla, orci ac
-            euismod semper, magna diam porttitor mauris, quis sollicitudin sapien justo in libero. Vestibulum mollis
-            mauris enim. Morbi euismod magna ac lorem rutrum elementum. Donec viverra auctor lobortis. Pellentesque eu
-            est a nulla placerat dignissim. Morbi a enim in magna semper bibendum. Etiam scelerisque, nunc ac egestas
-            consequat, odio nibh euismod nulla, eget auctor orci nibh vel nisi. Aliquam erat volutpat. Mauris vel neque
-            sit amet nunc gravida congue sed sit amet purus. Quisque lacus quam, egestas ac tincidunt a, lacinia vel
-            velit. Aenean facilisis nulla vitae urna tincidunt congue sed ut dui. Morbi malesuada nulla nec purus
-            convallis consequat. Vivamus id mollis quam. Morbi ac commodo nulla. In condimentum orci id nisl volutpat
-            bibendum. Quisque commodo hendrerit lorem quis egestas. Maecenas quis tortor arcu. Vivamus rutrum nunc non
-            neque consectetur quis placerat neque lobortis.
+            Kathryn has served as President and CEO of The Archway (formerly SafeHaven of Tarrant County) since 2015,
+            guiding the agency through remarkable growth and transformation. During her tenure, The Archway has doubled
+            its budget, expanded life-saving services for survivors of intimate partner violence (IPV), and built
+            stronger partnerships with the criminal justice system to hold offenders accountable. Under Kathryn's
+            leadership, The Archway has become a nationally recognized leader in comprehensive IPV services, offering
+            emergency shelter, transitional housing, legal advocacy, counseling, and prevention programs. Her innovative
+            approach to survivor-centered services has helped thousands of individuals and families escape violence and
+            rebuild their lives. Kathryn's commitment to evidence-based practices and data-driven solutions has
+            transformed how the organization measures impact and effectiveness. She has spearheaded initiatives to
+            address the complex needs of survivors, including those with disabilities, LGBTQ+ individuals, and
+            immigrants.
         </div>
 
-        <h2>Short Multi-line (Fits in 6 lines)</h2>
+        <h2>Short Text (Fits in 7 lines)</h2>
         <div class="truncate-multi">
-            This text is short enough that it fits within the visible lines limit, so it won't show truncation.
-            You should see the entire content without any ellipsis.
+            This is a shorter text that fits comfortably within the 7-line limit. Since it doesn't exceed the maximum
+            number of lines, it will be displayed in full without any truncation or READ MORE link.
         </div>
     </div>
 
